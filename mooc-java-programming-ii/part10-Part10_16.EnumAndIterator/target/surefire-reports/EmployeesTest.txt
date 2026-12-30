@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: EmployeesTest
+-------------------------------------------------------------------------------
+Tests run: 30, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.521 s <<< FAILURE! - in EmployeesTest
+filteredPrintingUsesIterator(EmployeesTest)  Time elapsed: 0.021 s  <<< FAILURE!
+java.lang.AssertionError: Class Employees method print(Education education) must use an iterator, check the material for details!
+	at EmployeesTest.usesIterator2(EmployeesTest.java:706)
+	at EmployeesTest.filteredPrintingUsesIterator(EmployeesTest.java:420)
+

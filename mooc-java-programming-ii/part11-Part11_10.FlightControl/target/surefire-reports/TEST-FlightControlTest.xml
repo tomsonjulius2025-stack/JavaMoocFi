@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="FlightControlTest" time="0.186" tests="12" errors="0" skipped="0" failures="11">
+  <properties>
+    <property name="sun.desktop" value="gnome"/>
+    <property name="awt.toolkit" value="sun.awt.X11.XToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/test-classes:/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/classes:/home/jjt/.m2/repository/junit/junit/4.12/junit-4.12.jar:/home/jjt/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/home/jjt/.m2/repository/fi/helsinki/cs/tmc/edu-test-utils/0.4.2/edu-test-utils-0.4.2.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value=""/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Linux"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-11-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/surefire/surefirebooter1214359027722717874.jar /home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/surefire 2026-06-03T19-06-19_607-jvmRun1 surefire12887516334354428167tmp surefire_014083625007573311091tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/test-classes:/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/classes:/home/jjt/.m2/repository/junit/junit/4.12/junit-4.12.jar:/home/jjt/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/home/jjt/.m2/repository/fi/helsinki/cs/tmc/edu-test-utils/0.4.2/edu-test-utils-0.4.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/jjt"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/usr/lib/jvm/java-11-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.X11GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl/target/surefire/surefirebooter1214359027722717874.jar"/>
+    <property name="jdk.net.URLClassPath.disableClassPathURLCheck" value="true"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.31+11-post-1ubuntu1-24.04.2-Ubuntu"/>
+    <property name="user.name" value="jjt"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.17.0-29-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/jjt/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-lts"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="11.0.31"/>
+    <property name="user.dir" value="/home/jjt/NetBeansProjects/mooc-java-programming-ii/part11-Part11_10.FlightControl"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.print.PSPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="11.0.31+11-post-1ubuntu1-24.04.2-Ubuntu"/>
+    <property name="java.specification.maintenance.version" value="3"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="55.0"/>
+  </properties>
+  <testcase name="outputOnAddingFlight" classname="FlightControlTest" time="0.131">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;2&#10;AY-123&#10;HEL&#10;TXL&#10;&#10;x&#10;x&#10;&#10;the program should have printed the line &quot;Airport Asset Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+2
+AY-123
+HEL
+TXL
+
+x
+x
+
+the program should have printed the line "Airport Asset Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.outputOnAddingFlight(FlightControlTest.java:119)
+</failure>
+  </testcase>
+  <testcase name="airplaneDetails1" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;x&#10;3&#10;AY-123&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+x
+3
+AY-123
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.airplaneDetails1(FlightControlTest.java:310)
+</failure>
+  </testcase>
+  <testcase name="airplaneDetails2" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;1&#10;DE-213&#10;75&#10;x&#10;3&#10;AY-123&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+1
+DE-213
+75
+x
+3
+AY-123
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.airplaneDetails2(FlightControlTest.java:340)
+</failure>
+  </testcase>
+  <testcase name="outputOnAddingPlane" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;x&#10;x&#10;&#10;the program should have printed the line &quot;Airport Asset Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+x
+x
+
+the program should have printed the line "Airport Asset Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.outputOnAddingPlane(FlightControlTest.java:79)
+</failure>
+  </testcase>
+  <testcase name="complicatedInput" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;1&#10;DE-213&#10;75&#10;1&#10;RU-999&#10;430&#10;2&#10;AY-123&#10;HEL&#10;TXL&#10;2&#10;AY-123&#10;JFK&#10;HEL&#10;2&#10;DE-213&#10;TXL&#10;BAL&#10;x&#10;2&#10;1&#10;3&#10;AY-123&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+1
+DE-213
+75
+1
+RU-999
+430
+2
+AY-123
+HEL
+TXL
+2
+AY-123
+JFK
+HEL
+2
+DE-213
+TXL
+BAL
+x
+2
+1
+3
+AY-123
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.complicatedInput(FlightControlTest.java:380)
+</failure>
+  </testcase>
+  <testcase name="ClassIsPublic" classname="FlightControlTest" time="0"/>
+  <testcase name="printingAirplanes1" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;x&#10;1&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+x
+1
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printingAirplanes1(FlightControlTest.java:147)
+</failure>
+  </testcase>
+  <testcase name="printingAirplanes2" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;1&#10;DE-213&#10;75&#10;x&#10;1&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+1
+DE-213
+75
+x
+1
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printingAirplanes2(FlightControlTest.java:173)
+</failure>
+  </testcase>
+  <testcase name="printingFlights1" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;2&#10;AY-123&#10;HEL&#10;TXL&#10;x&#10;2&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+2
+AY-123
+HEL
+TXL
+x
+2
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printingFlights1(FlightControlTest.java:207)
+</failure>
+  </testcase>
+  <testcase name="printingFlights2" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;2&#10;AY-123&#10;HEL&#10;TXL&#10;2&#10;AY-123&#10;JFK&#10;HEL&#10;x&#10;2&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+2
+AY-123
+HEL
+TXL
+2
+AY-123
+JFK
+HEL
+x
+2
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printingFlights2(FlightControlTest.java:236)
+</failure>
+  </testcase>
+  <testcase name="printingFlights3" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;1&#10;AY-123&#10;108&#10;1&#10;DE-213&#10;75&#10;2&#10;AY-123&#10;HEL&#10;TXL&#10;2&#10;AY-123&#10;JFK&#10;HEL&#10;2&#10;DE-213&#10;TXL&#10;BAL&#10;x&#10;2&#10;x&#10;&#10;the program should have printed the line &quot;Flight Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+1
+AY-123
+108
+1
+DE-213
+75
+2
+AY-123
+HEL
+TXL
+2
+AY-123
+JFK
+HEL
+2
+DE-213
+TXL
+BAL
+x
+2
+x
+
+the program should have printed the line "Flight Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printingFlights3(FlightControlTest.java:272)
+</failure>
+  </testcase>
+  <testcase name="printsMenusAndExits" classname="FlightControlTest" time="0">
+    <failure message="Make sure that the prints of the program exactly match the example&#10;&#10;the user input was:&#10;x&#10;x&#10;&#10;the program should have printed the line &quot;Airport Asset Control&quot; in the right place&#10;your program printed:&#10;&#10;" type="java.lang.AssertionError">java.lang.AssertionError: 
+Make sure that the prints of the program exactly match the example
+
+the user input was:
+x
+x
+
+the program should have printed the line "Airport Asset Control" in the right place
+your program printed:
+
+
+	at FlightControlTest.assertRight(FlightControlTest.java:413)
+	at FlightControlTest.printsMenusAndExits(FlightControlTest.java:47)
+</failure>
+  </testcase>
+</testsuite>
